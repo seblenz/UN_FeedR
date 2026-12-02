@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-01T13:40:53.196Z",
+  "generatedAt": "2026-12-02T14:45:47.798Z",
   "matches": [
+    {
+      "meetingId": "asset/k13/k13xo1cy27",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "69th CND and 35th CCPCJ Reconvened Sessions [Meeting 1]",
+      "date": "2026-12-02T00:00:00.000Z",
+      "body": "Economic and Social Council",
+      "snippet": "… leverage the recommendations emerging from the Congress, including those of youth, and harness to positive potential of technology, including artificial intelligence, to address involving their threat. I also invite delegation to consider how we can advance the implementation of the …",
+      "link": "https://transcripts.un.org/en/asset/k13/k13xo1cy27?t=53:20"
+    },
+    {
+      "meetingId": "asset/k1c/k1cplnbbtn",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "(3rd meeting) First Review Conference of States Parties to the Treaty on the Prohibition of Nuclear Weapons",
+      "date": "2026-12-01T00:00:00.000Z",
+      "body": null,
+      "snippet": "… the ongoing stockpiling expansion and modernization of nuclear arsenals. Of equal concern is the integration of emerging technologies, including artificial intelligence, into nuclear command, control, and communication system, which further escalates this risk. Ghana rejects the notion that nuclear deterrence …",
+      "link": "https://transcripts.un.org/en/asset/k1c/k1cplnbbtn?t=33:47"
+    },
+    {
+      "meetingId": "ga/81/43",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "General Assembly: 43rd plenary meeting, 81st session",
+      "date": "2026-12-01T00:00:00.000Z",
+      "body": "General Assembly",
+      "snippet": "… to continue. Victims and their families must receive compensation, restitution, and rehabilitation. Fifth, an end to the use of artificial intelligence targeting tools and autonomous weapon systems in Gaza. The modus calls for urgent progress towards a legally binding instrument …",
+      "link": "https://transcripts.un.org/en/ga/81/43?t=1:05:26"
+    },
     {
       "meetingId": "asset/k18/k186e6xf7p",
       "term": "artificial intelligence",
@@ -2167,39 +2200,6 @@
       "body": "General Assembly",
       "snippet": "… that forward. It's an incredibly power intensive, compute intensive, expertise intensive role. What we're seeing with the potential for artificial intelligence powered weather prediction is that you can get instances, the same level of accuracy of predictions on a $5,000 …",
       "link": "https://transcripts.un.org/en/asset/k1p/k1pwxjwc2k?t=1:57:17"
-    },
-    {
-      "meetingId": "ga/c1/81/12",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "First Committee, 12th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-16T00:00:00.000Z",
-      "body": "First Committee",
-      "snippet": "… a world free of nuclear weapons. We are also concerned by the potential risks associated with emerging technologies, including artificial intelligence, when integrated into military decision-making and nuclear systems. Such developments raise important questions regarding human control, judgment, accountability, and …",
-      "link": "https://transcripts.un.org/en/ga/c1/81/12?t=21:55"
-    },
-    {
-      "meetingId": "ga/c3/81/18",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Third Committee, 18th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-16T00:00:00.000Z",
-      "body": "Third Committee",
-      "snippet": "… and remedy their actual and potential human rights impact, to hold them accountable. Just like in the context of artificial intelligence, it is imperative that the use of technology in transitional justice contexts is designed, deployed, and governed in a …",
-      "link": "https://transcripts.un.org/en/ga/c3/81/18?t=1:33:17"
-    },
-    {
-      "meetingId": "asset/k1j/k1j142o274",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "(Part 1) A Planet Fit for the Future: Restoring Trust through Climate Action - Special Event, General Assembly, 81st session",
-      "date": "2026-10-16T00:00:00.000Z",
-      "body": "General Assembly",
-      "snippet": "… the means to act. Risk knowledge should connect with predictable finance, evacuation plans, resilient infrastructure, and trusted local communication. Artificial intelligence and digital tools can offer us possibility of mapping terrain, tracking weather patterns, identifying vulnerable areas, informing at-risk populations, …",
-      "link": "https://transcripts.un.org/en/asset/k1j/k1j142o274?t=21:14"
     }
   ]
 }

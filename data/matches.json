@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-03T19:12:41.107Z",
+  "generatedAt": "2026-12-04T12:28:55.168Z",
   "matches": [
+    {
+      "meetingId": "asset/k1m/k1m5ki65hj",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "15th African Regional Meeting Plenary sitting: Discussion of the Report of the Director-General (part5)",
+      "date": "2026-12-04T00:00:00.000Z",
+      "body": null,
+      "snippet": "… and deliver measurable results without creating parallel structures or unfunded obligations. Zambia also supports a human-centered approach to digitalization, artificial intelligence, and platform work. Innovation must be accompanied by transparency, privacy, non-discrimination, human oversight, occupational safety, and access to remedies. …",
+      "link": "https://transcripts.un.org/en/asset/k1m/k1m5ki65hj?t=31:33"
+    },
+    {
+      "meetingId": "asset/k17/k175jn2p15",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "15th African Regional Meeting Plenary sitting: Discussion of the Report of the Director-General (part3)",
+      "date": "2026-12-03T00:00:00.000Z",
+      "body": null,
+      "snippet": "… Africa. We are working with partners to connect skills development to jobs and enterprise opportunities, particularly for young women. Artificial intelligence and digital technologies can raise productivity and help small enterprises reach new markets. Realizing these gains requires affordable connectivity, …",
+      "link": "https://transcripts.un.org/en/asset/k17/k175jn2p15?t=16:06"
+    },
+    {
+      "meetingId": "ga/81/46",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "General Assembly: 46th plenary meeting, 81st session",
+      "date": "2026-12-03T00:00:00.000Z",
+      "body": "General Assembly",
+      "snippet": "… 168. Against, 5. Abstentions, 9. Draft resolution 41 as a whole is adopted. Draft resolution 42 is entitled “Artificial Intelligence in the Military Domain and Its Implications for International Peace and Security.” I now put to the vote the first …",
+      "link": "https://transcripts.un.org/en/ga/81/46?t=2:29:21"
+    },
+    {
+      "meetingId": "asset/k12/k12a8e3u6t",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Artificial Intelligence and Nuclear Weapons - TPNW Review Conference Side Event",
+      "date": "2026-12-03T00:00:00.000Z",
+      "body": null,
+      "snippet": "… environment in which nuclear arsenals are developed and deployed. Moreover, nuclear weapons have been redesigned, modernized, and miniaturized by artificial intelligence. Therefore, the integration of emerging technologies and artificial intelligence and other new technologies into the operation of nuclear command, …",
+      "link": "https://transcripts.un.org/en/asset/k12/k12a8e3u6t?t=17:41"
+    },
     {
       "meetingId": "asset/k12/k1245mo77w",
       "term": "artificial intelligence",
@@ -2156,50 +2200,6 @@
       "body": "Third Committee",
       "snippet": "… of new surveillance technologies to counter terrorism has enabled the targeting of human rights defenders, including the use of artificial intelligence, facial recognition, spyware, traveller data information sharing, and data sharing under the Cybercrime Convention. The development and export of …",
       "link": "https://transcripts.un.org/en/asset/k1f/k1fh8r6rqr?t=44:15"
-    },
-    {
-      "meetingId": "ccpr/4291",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "4291st Meeting, 146th Session, Human Rights Committee (CCPR)",
-      "date": "2026-10-20T00:00:00.000Z",
-      "body": null,
-      "snippet": "… which was of great concern to me, which was the online dimension, the link between freedom of association and artificial intelligence and new technologies. I. Really needed to learn more about that, so I held various consultations on that subject. …",
-      "link": "https://transcripts.un.org/en/ccpr/4291?t=19:17"
-    },
-    {
-      "meetingId": "asset/k1a/k1ag8846pp",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Conference of the Parties to UNTOC, 13th session [Meeting 3]",
-      "date": "2026-10-20T00:00:00.000Z",
-      "body": null,
-      "snippet": "… technology in support of national and international efforts. Accordingly, the UAE continues to invest in innovative technological solutions, including artificial intelligence applications and digital tools, to enhance the effectiveness of law enforcement agencies and strengthen their capacity to confront emerging …",
-      "link": "https://transcripts.un.org/en/asset/k1a/k1ag8846pp?t=58:30"
-    },
-    {
-      "meetingId": "ccpr/4289",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "4289th Meeting, 146th Session, Human Rights Committee (CCPR)",
-      "date": "2026-10-19T00:00:00.000Z",
-      "body": null,
-      "snippet": "… in addressing current and emerging human rights challenges. Among today's emerging challenges are the opportunities and risks presented by artificial intelligence and other new technologies. The covenant establishes state obligations to respect human dignity, protect fundamental freedoms, prevent discrimination, and …",
-      "link": "https://transcripts.un.org/en/ccpr/4289?t=0:55"
-    },
-    {
-      "meetingId": "ga/c6/81/20",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Sixth Committee, 20th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-19T00:00:00.000Z",
-      "body": "Sixth Committee",
-      "snippet": "… digital economy, the Commission requested the Secretariat to continue its exploratory work to take stock of the use of artificial intelligence tools in arbitration and mediation and platform-based dispute resolution, and to examine the issues on remote hearing in arbitration …",
-      "link": "https://transcripts.un.org/en/ga/c6/81/20?t=35:36"
     }
   ]
 }

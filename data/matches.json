@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-05T15:01:21.870Z",
+  "generatedAt": "2026-12-05T23:42:50.713Z",
   "matches": [
+    {
+      "meetingId": "asset/k19/k19nbc0bhv",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "The Right to Development at 40: Revitalising an Agenda for Global Justice (Opening / Morning Sessions)",
+      "date": "2026-12-04T00:00:00.000Z",
+      "body": null,
+      "snippet": "… the enjoyment of all human rights. In today's turbulent world, economic uncertainty, inequality, and conflicts are taking their toll. Artificial intelligence offers extraordinary opportunities, but without safeguards, it could further deepen inequalities. This makes the Declaration's conviction all the more …",
+      "link": "https://transcripts.un.org/en/asset/k19/k19nbc0bhv?t=4:22"
+    },
     {
       "meetingId": "asset/k1v/k1vygdbc58",
       "term": "artificial intelligence",
@@ -2189,17 +2200,6 @@
       "body": null,
       "snippet": "… connection between different criminal networks and the use, the harnessing of new technologies, as well as illicit financing, cybercrime, artificial intelligence, and the criminal use of drones. These are all fresh challenges standing in the way of the investigation, prosecution, …",
       "link": "https://transcripts.un.org/en/asset/k10/k10pxdo5g8?t=1:13:35"
-    },
-    {
-      "meetingId": "asset/k1z/k1zoeztm7j",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "3rd meeting, 33rd Session of the Committee of Experts on International Cooperation in Tax Matters",
-      "date": "2026-10-21T00:00:00.000Z",
-      "body": null,
-      "snippet": "… those questions. Right, so that was more or less all about work stream two. The note about link with artificial intelligence, there is also further coordination will be intended. It's basically that to tax land and property administration needs reliable …",
-      "link": "https://transcripts.un.org/en/asset/k1z/k1zoeztm7j?t=1:26:37"
     }
   ]
 }

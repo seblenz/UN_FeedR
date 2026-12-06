@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:42:50.713Z",
+  "generatedAt": "2026-12-06T05:19:58.866Z",
   "matches": [
     {
       "meetingId": "asset/k19/k19nbc0bhv",
@@ -275,6 +275,28 @@
       "body": "Economic and Social Council",
       "snippet": "… leverage the recommendations emerging from the Congress, including those of youth, and harness to positive potential of technology, including artificial intelligence, to address involving their threat. I also invite delegation to consider how we can advance the implementation of the …",
       "link": "https://transcripts.un.org/en/asset/k13/k13xo1cy27?t=53:20"
+    },
+    {
+      "meetingId": "asset/k1r/k1r8myxasm",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "1st Session – Espoo Convention MOP 10 & SEA Protocol MOP 6",
+      "date": "2026-12-01T00:00:00.000Z",
+      "body": null,
+      "snippet": "… provided that transparency, accountability, scientific integrity, and meaningful public participation are safeguarded. Therefore, your discussions on the application of artificial intelligence in environmental assessment are particularly timely. Similarly important is today's joint side event on critical minerals for a sustainable …",
+      "link": "https://transcripts.un.org/en/asset/k1r/k1r8myxasm?t=2:30"
+    },
+    {
+      "meetingId": "asset/k10/k10kerd7c3",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "2nd Session – Espoo Convention MOP 10 & SEA Protocol MOP 6",
+      "date": "2026-12-01T00:00:00.000Z",
+      "body": null,
+      "snippet": "… by deleting subparagraphs I. III, IV and V, and just keeping the practical non-binding document on how to use artificial intelligence responsibly in environmental impact assessment and strategic environmental assessment procedures.",
+      "link": "https://transcripts.un.org/en/asset/k10/k10kerd7c3?t=35:47"
     },
     {
       "meetingId": "asset/k1c/k1cplnbbtn",
@@ -2178,28 +2200,6 @@
       "body": "Third Committee",
       "snippet": "… to family life and family unity and other child rights. In this regard, with new and emerging technologies, including artificial intelligence, how can Member States better incorporate and maximize the benefits of these technologies in assessing reunification applications and re-asylum …",
       "link": "https://transcripts.un.org/en/ga/c3/81/22?t=41:03"
-    },
-    {
-      "meetingId": "ga/c1/81/16/2",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "First Committee, 16th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-21T00:00:00.000Z",
-      "body": "First Committee",
-      "snippet": "… design, engineering, and manufacturing of complex systems and equipment for space exploration. Armenia also recognizes the growing convergence between artificial intelligence and space technologies, particularly in areas such as satellite data analysis and space situational awareness. Mr. Chair, The international …",
-      "link": "https://transcripts.un.org/en/ga/c1/81/16/2?t=41:11"
-    },
-    {
-      "meetingId": "asset/k10/k10pxdo5g8",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Conference of the Parties to UNTOC, 13th session [Meeting 5]",
-      "date": "2026-10-21T00:00:00.000Z",
-      "body": null,
-      "snippet": "… connection between different criminal networks and the use, the harnessing of new technologies, as well as illicit financing, cybercrime, artificial intelligence, and the criminal use of drones. These are all fresh challenges standing in the way of the investigation, prosecution, …",
-      "link": "https://transcripts.un.org/en/asset/k10/k10pxdo5g8?t=1:13:35"
     }
   ]
 }

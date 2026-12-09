@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-08T22:56:26.876Z",
+  "generatedAt": "2026-12-09T09:01:53.267Z",
   "matches": [
+    {
+      "meetingId": "asset/k1d/k1dz4ipyl8",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Second Plenary Meeting - 2026 UN Water Conference",
+      "date": "2026-12-08T00:00:00.000Z",
+      "body": null,
+      "snippet": "… water scarcity for at least one month every year. In the 21st century, a century of high technologies, including artificial intelligence, more than two billion people still live without access to pure drinking water, while three and a half billion …",
+      "link": "https://transcripts.un.org/en/asset/k1d/k1dz4ipyl8?t=1:32"
+    },
+    {
+      "meetingId": "asset/k1p/k1ptodit6t",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Global Launch of MaiWater AI: A New Generation of AI-Powered Hydrological Modeling - Side Event, 2026 UN Water Conference",
+      "date": "2026-12-08T00:00:00.000Z",
+      "body": null,
+      "snippet": "… efforts towards a more water secure future. Before we proceed, and given that this initiative gives or brings together artificial intelligence and hydrological science, I thought it would be better to let AI itself introduce the project. Allow me to …",
+      "link": "https://transcripts.un.org/en/asset/k1p/k1ptodit6t?t=0:19"
+    },
+    {
+      "meetingId": "asset/k1z/k1zv49eoyu",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "(4th meeting) Global Mechanism on ICTs in the Context of International Security - Dedicated Thematic Groups",
+      "date": "2026-12-08T00:00:00.000Z",
+      "body": null,
+      "snippet": "… the five pillars, which can be implemented flexibly. Now, the checklist, of course, at the moment does not mention artificial intelligence. Of course, we need to then ask ourselves, in the future, is there potential, as dialogue matures, for each …",
+      "link": "https://transcripts.un.org/en/asset/k1z/k1zv49eoyu?t=16:17"
+    },
     {
       "meetingId": "asset/k1p/k1pch1ssf0",
       "term": "artificial intelligence",
@@ -2167,39 +2200,6 @@
       "body": "First Committee",
       "snippet": "Thank you, Chair. Artificial intelligence, autonomous systems, and other emerging technologies are transforming the international security environment. While offering significant benefits, they also present …",
       "link": "https://transcripts.un.org/en/ga/c1/81/19?t=50:53"
-    },
-    {
-      "meetingId": "ga/c3/81/26",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Third Committee, 26th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-23T00:00:00.000Z",
-      "body": "Third Committee",
-      "snippet": "… This is why we published the guidelines and for next open dialogue with all the state parties. Mr. Chair, artificial intelligence is already reshaping education, employment, healthcare, and public services. It can expand the communication, accessibility, and independent living. Yet …",
-      "link": "https://transcripts.un.org/en/ga/c3/81/26?t=25:43"
-    },
-    {
-      "meetingId": "asset/k12/k12shupyua",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "A Security Lexicon for AI",
-      "date": "2026-10-23T00:00:00.000Z",
-      "body": null,
-      "snippet": "… excellencies, distinguished delegates. Let me also thank UNIDIR for bringing us together to launch work on the lexicon for artificial intelligence at a very timely moment. Anyone even remotely familiar with discussions within the UN knows that words do matter. …",
-      "link": "https://transcripts.un.org/en/asset/k12/k12shupyua?t=8:37"
-    },
-    {
-      "meetingId": "cedaw/3036",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "3036th Meeting, 93rd Session, Committee on the Elimination of Discrimination against Women (CEDAW)",
-      "date": "2026-10-23T00:00:00.000Z",
-      "body": null,
-      "snippet": "… They can protect women peacebuilders. They can include women with disability. They can hold businesses accountable. They can govern artificial intelligence through a human rights and gender lens. The measure of our commitment will not be found in the eloquence …",
-      "link": "https://transcripts.un.org/en/cedaw/3036?t=18:31"
     }
   ]
 }

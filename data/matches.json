@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-10T21:47:53.321Z",
+  "generatedAt": "2026-12-11T13:12:27.005Z",
   "matches": [
+    {
+      "meetingId": "asset/k1w/k1wmmrxivs",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "7th Meeting, 10th Session of the Working Group on the Strengthening of the BWC",
+      "date": "2026-12-10T00:00:00.000Z",
+      "body": null,
+      "snippet": "… scientists. That's in room three. Another side event in Concordia 1, governing dual use knowledge in the age of artificial intelligence. That is hosted by Peru, the Center for the Study of Existential Risk, and the Center for Pandemic Risk …",
+      "link": "https://transcripts.un.org/en/asset/k1w/k1wmmrxivs?t=14:07"
+    },
+    {
+      "meetingId": "asset/k1e/k1e9l9bysx",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "(8th meeting) Global Mechanism on ICTs in the Context of International Security - Dedicated Thematic Groups",
+      "date": "2026-12-10T00:00:00.000Z",
+      "body": null,
+      "snippet": "… the cyber threat landscape doesn't wait for us to catch up. My question is, what impact do you expect artificial intelligence to have on small island developing states such as Vanuatu and my state of Antigua and Barbuda? Thank you.",
+      "link": "https://transcripts.un.org/en/asset/k1e/k1e9l9bysx?t=40:21"
+    },
+    {
+      "meetingId": "asset/k1y/k1ydfy49v2",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Deepfakes: Threats, Victims and the Detection Challenge",
+      "date": "2026-12-10T00:00:00.000Z",
+      "body": null,
+      "snippet": "… harness AI responsibly in their daily work. Our AI Toolkit is also referenced prominently in UNOCT's Practice Guide on Artificial Intelligence and Preventing and Countering Violent Extremism, or PCVE, published in February of 2026. These achievements demonstrate the value of …",
+      "link": "https://transcripts.un.org/en/asset/k1y/k1ydfy49v2?t=28:01"
+    },
+    {
+      "meetingId": "asset/k11/k11vrk0dmg",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Arria-Formula Meeting \"Energy Geopolitics and Maritime Security: From Securing Sea Lanes to Strengthening Global Energy Resilience\"",
+      "date": "2026-12-10T00:00:00.000Z",
+      "body": "Security Council",
+      "snippet": "… systems and resilient transport, diversifying supply routes, technology transfer to deal with these new threats, including threats pertaining to artificial intelligence. We should also ensure the protection of seafarers who are on the front lines of these crises. Madam President, …",
+      "link": "https://transcripts.un.org/en/asset/k11/k11vrk0dmg?t=1:47:17"
+    },
     {
       "meetingId": "asset/k1o/k1oj9vi0vb",
       "term": "artificial intelligence",
@@ -2156,50 +2200,6 @@
       "body": null,
       "snippet": "… the UN system and through official development assistance provided by individual donors. We underscore that emerging technologies, including generative artificial intelligence, should be harnessed to promote the empowerment of women and women reject the misuse to target women, including women …",
       "link": "https://transcripts.un.org/en/asset/k1o/k1o4q6guhp?lang=floor&t=45:42"
-    },
-    {
-      "meetingId": "asset/k1w/k1wz6wcug2",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Georgios Gerapetritis (Greece) on behalf of others on Women, Peace and Security – Joint Security Council Media Stakeout",
-      "date": "2026-10-27T00:00:00.000Z",
-      "body": null,
-      "snippet": "… the UN system and through official development assistance provided by individual donors. We underscore that emerging technologies, including generative artificial intelligence, should be harnessed to promote the empowerment of women, and we reject the misuse to target women including women …",
-      "link": "https://transcripts.un.org/en/asset/k1w/k1wz6wcug2?lang=floor&t=0:03"
-    },
-    {
-      "meetingId": "ga/c1/81/23",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "First Committee, 23rd plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-27T00:00:00.000Z",
-      "body": "First Committee",
-      "snippet": "… decision. The Committee will now proceed to take action on draft decision L.21 entitled “Possible risks of integration of artificial intelligence into command, control, and communication system of nuclear weapons. I now give the floor to the Secretary.",
-      "link": "https://transcripts.un.org/en/ga/c1/81/23?t=55:18"
-    },
-    {
-      "meetingId": "sc/10254",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Women and peace and security in the next quarter-century: fulfilling the promise through implementation - Security Council, 10254th meeting",
-      "date": "2026-10-27T00:00:00.000Z",
-      "body": "Security Council",
-      "snippet": "… mount, as respect for their human rights erodes in many parts of the world, and as emerging technologies, including artificial intelligence, pose new risks to their participation in public and political life, we must redouble our efforts to make the …",
-      "link": "https://transcripts.un.org/en/sc/10254?t=51:28"
-    },
-    {
-      "meetingId": "asset/k18/k18l0okbc1",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Lana Nusseibeh - Interactive dialogue for the position of the next Secretary-General of the United Nations",
-      "date": "2026-10-27T00:00:00.000Z",
-      "body": "General Assembly",
-      "snippet": "… decade in developing countries. This fact must inform our work in peace and security, development, and human rights alike. Artificial intelligence will be either the great equalizer or the great divider. The choice is ours. The UN can support agreement …",
-      "link": "https://transcripts.un.org/en/asset/k18/k18l0okbc1?t=25:10"
     }
   ]
 }

@@ -1,6 +1,61 @@
 {
-  "generatedAt": "2026-12-11T13:12:27.005Z",
+  "generatedAt": "2026-12-12T09:03:39.315Z",
   "matches": [
+    {
+      "meetingId": "asset/k1e/k1e9sjwh0i",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "9th Meeting, 10th Session of the Working Group on the Strengthening of the BWC",
+      "date": "2026-12-11T00:00:00.000Z",
+      "body": null,
+      "snippet": "… to the two side events that are taking place. One is in room three on the beneficial uses of artificial intelligence for BWC implementation and compliance by NTI, and the other one is in room 12 on integrating biological security …",
+      "link": "https://transcripts.un.org/en/asset/k1e/k1e9sjwh0i?t=49:42"
+    },
+    {
+      "meetingId": "asset/k18/k18qe061em",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "(9th meeting) Global Mechanism on ICTs in the Context of International Security - Dedicated Thematic Groups",
+      "date": "2026-12-11T00:00:00.000Z",
+      "body": null,
+      "snippet": "… national CERTs, and other competent authorities could interact more effectively, drawing upon existing international, regional, and subregional arrangements. Finally, artificial intelligence can strengthen cyber capacity building by making practical training more accessible and responsive to local needs. National and regional …",
+      "link": "https://transcripts.un.org/en/asset/k18/k18qe061em?t=2:39:09"
+    },
+    {
+      "meetingId": "asset/k1d/k1dlxr3sfb",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "UNICEF at 80: Choose a Future for Children",
+      "date": "2026-12-11T00:00:00.000Z",
+      "body": null,
+      "snippet": "… expand possibilities. Never reinforce bias or create new barriers. Today, when education is increasingly linked to digital skills and artificial intelligence, it is indispensable for every child to have the same opportunity to benefit from technology. I really do believe …",
+      "link": "https://transcripts.un.org/en/asset/k1d/k1dlxr3sfb?t=1:30:28"
+    },
+    {
+      "meetingId": "sc/10293",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Central African region - Security Council, 10293rd meeting",
+      "date": "2026-12-11T00:00:00.000Z",
+      "body": "Security Council",
+      "snippet": "… by the increase in hate speech and divisive rhetoric online. This rhetoric has been amplified by social media and artificial intelligence. UNOCA will continue its work alongside its partners to raise awareness among actors concerned regarding the dangers of this …",
+      "link": "https://transcripts.un.org/en/sc/10293?t=1:30"
+    },
+    {
+      "meetingId": "asset/k1i/k1iabrnqgr",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "(10th meeting) Global Mechanism on ICTs in the Context of International Security - Dedicated Thematic Groups",
+      "date": "2026-12-11T00:00:00.000Z",
+      "body": null,
+      "snippet": "… technologies, which was raised during this week. Emerging technologies should not be treated as undifferentiated category or limited to artificial intelligence. These cybersecurity implications should be assessed according to the functions they enable, the dependencies they create, and decisions they …",
+      "link": "https://transcripts.un.org/en/asset/k1i/k1iabrnqgr?t=1:07:52"
+    },
     {
       "meetingId": "asset/k1w/k1wmmrxivs",
       "term": "artificial intelligence",
@@ -77,6 +132,17 @@
       "body": null,
       "snippet": "… technological innovation and its application. strengthen and expand the use of digital monitoring, hydrological forecasting, digital twin technologies, and artificial intelligence to support water allocation projects and smart operation and maintenance. Sixth is to strengthen sustained investments through multiple financing …",
       "link": "https://transcripts.un.org/en/asset/k1k/k1kp22uf5u?t=47:27"
+    },
+    {
+      "meetingId": "asset/k1s/k1sorm26qv",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Catalyzing Regional Water Action for Climate-Resilient Agriculture: The Africa RISE-RAP Framework - Side Event, 2026 UN Water Conference",
+      "date": "2026-12-09T00:00:00.000Z",
+      "body": null,
+      "snippet": "… now with World Bank Group and others. But the other thing I wanted to add is the use of artificial intelligence. We are currently, as you know, testing new models of AI to be able to help small farmers to …",
+      "link": "https://transcripts.un.org/en/asset/k1s/k1sorm26qv?t=43:33"
     },
     {
       "meetingId": "asset/k1n/k1nhvdukwt",
@@ -2134,72 +2200,6 @@
       "body": "Fourth Committee",
       "snippet": "… the Global Data Festival and the Kenya Space Expo and Conference, highlighting the contribution of Earth observation, geospatial, technologies, artificial intelligence, and advanced data systems to sustainable development and resilience. This event also strengthened collaboration among policymakers, researchers, innovators, and …",
       "link": "https://transcripts.un.org/en/ga/c4/81/13?t=47:38"
-    },
-    {
-      "meetingId": "asset/k18/k18dopph9f",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "5th Meeting, 2nd Session of the Intergovernmental Working Group on Older Persons (IGWG)",
-      "date": "2026-10-28T00:00:00.000Z",
-      "body": null,
-      "snippet": "… religion, and sexual orientation. Fifth, support family caregivers and care partners. While respecting older persons' choices. Digital technologies and artificial intelligence must strengthen human care, protect privacy, and prevent exclusion. Sixth, establish clear state responsibilities, dedicated resources, workforce education, independent …",
-      "link": "https://transcripts.un.org/en/asset/k18/k18dopph9f?t=3:15:01"
-    },
-    {
-      "meetingId": "asset/k14/k14lrxnn2c",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "5th Meeting, 14th Session of the Expert Mechanism on the Right to Development",
-      "date": "2026-10-28T00:00:00.000Z",
-      "body": null,
-      "snippet": "… that could be helpful to other states. Speaker is Professor Dr. Myrna Rivas-Villarde. Thank you for coming. So neuroscience, artificial intelligence, and data-driven research are fast becoming part of what development means. And Indigenous peoples are increasingly being approached as …",
-      "link": "https://transcripts.un.org/en/asset/k14/k14lrxnn2c?t=31:16"
-    },
-    {
-      "meetingId": "asset/k1c/k1c4ts3ao3",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Opening Ceremony – 7th World Forum on Intercultural Dialogue (Baku, Azerbaijan)",
-      "date": "2026-10-28T00:00:00.000Z",
-      "body": null,
-      "snippet": "… eroding social trust. Hate speech, xenophobia, and religious intolerance are finding new outlets, while emerging and new technology, including artificial intelligence, amplify prejudice and division on a scale that was difficult to imagine only a few years ago. These forces …",
-      "link": "https://transcripts.un.org/en/asset/k1c/k1c4ts3ao3?t=39:34"
-    },
-    {
-      "meetingId": "asset/k1a/k1arefslmz",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "2nd Meeting, 2nd Session of the Intergovernmental Working Group on Older Persons (IGWG)",
-      "date": "2026-10-28T00:00:00.000Z",
-      "body": null,
-      "snippet": "… toll this takes on the older population, who find it more difficult to flee. We see the capabilities of artificial intelligence grow exponentially, but at the same time also the increase of the dual vulnerability of older persons in the …",
-      "link": "https://transcripts.un.org/en/asset/k1a/k1arefslmz?t=1:51:24"
-    },
-    {
-      "meetingId": "asset/k1l/k1l5906cg3",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Gender Forum - taking action for the gender response Implementation of the KM-GBF, UN Convention on Biodiversity – COP 17",
-      "date": "2026-10-27T00:00:00.000Z",
-      "body": null,
-      "snippet": "… our conversation and speaking also about biases. I will also add, for example, algorithmic biases as we speak about artificial intelligence a lot nowadays and the barriers that women face. from all walks of life, even for applying a loan …",
-      "link": "https://transcripts.un.org/en/asset/k1l/k1l5906cg3?t=56:46"
-    },
-    {
-      "meetingId": "asset/k1o/k1o4q6guhp",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Security Council Media Stakeout",
-      "date": "2026-10-27T00:00:00.000Z",
-      "body": null,
-      "snippet": "… the UN system and through official development assistance provided by individual donors. We underscore that emerging technologies, including generative artificial intelligence, should be harnessed to promote the empowerment of women and women reject the misuse to target women, including women …",
-      "link": "https://transcripts.un.org/en/asset/k1o/k1o4q6guhp?lang=floor&t=45:42"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:03:39.315Z",
+  "generatedAt": "2026-12-13T20:44:58.527Z",
   "matches": [
     {
       "meetingId": "asset/k1e/k1e9sjwh0i",
@@ -55,6 +55,17 @@
       "body": null,
       "snippet": "… technologies, which was raised during this week. Emerging technologies should not be treated as undifferentiated category or limited to artificial intelligence. These cybersecurity implications should be assessed according to the functions they enable, the dependencies they create, and decisions they …",
       "link": "https://transcripts.un.org/en/asset/k1i/k1iabrnqgr?t=1:07:52"
+    },
+    {
+      "meetingId": "asset/k1e/k1e7cpgpoe",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "WMO Commons: Investing in Global Weather, Climate and Water Intelligence - SDG Media Zone, 2026 UN Water Conference",
+      "date": "2026-12-10T00:00:00.000Z",
+      "body": null,
+      "snippet": "… you for your attention. Kazakhstan stands ready to further strengthen cooperation with WMO in improving hydrological forecasting methods, applying artificial intelligence, and building professional capacity. Thank you for your attention.",
+      "link": "https://transcripts.un.org/en/asset/k1e/k1e7cpgpoe?t=11:28"
     },
     {
       "meetingId": "asset/k1w/k1wmmrxivs",
@@ -2189,17 +2200,6 @@
       "body": null,
       "snippet": "… heritage. Recognizing the importance of innovation, Sri Lanka is advancing the digital transformation of biological conservations. digital monitoring system, artificial intelligence, satellite-based observation, and drone technology are increasingly being utilized to strengthen the ecosystem monitoring, improve protected area management, detect …",
       "link": "https://transcripts.un.org/en/asset/k1t/k1tbaqyhw0?t=1:38:08"
-    },
-    {
-      "meetingId": "ga/c4/81/13",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Fourth Committee, 13th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-28T00:00:00.000Z",
-      "body": "Fourth Committee",
-      "snippet": "… the Global Data Festival and the Kenya Space Expo and Conference, highlighting the contribution of Earth observation, geospatial, technologies, artificial intelligence, and advanced data systems to sustainable development and resilience. This event also strengthened collaboration among policymakers, researchers, innovators, and …",
-      "link": "https://transcripts.un.org/en/ga/c4/81/13?t=47:38"
     }
   ]
 }

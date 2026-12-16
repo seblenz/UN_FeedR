@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-16T16:35:54.289Z",
+  "generatedAt": "2026-12-16T23:42:22.463Z",
   "matches": [
+    {
+      "meetingId": "briefing/sg/2026-12-16",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Press Conference: António Guterres, UN Secretary-General",
+      "date": "2026-12-16T00:00:00.000Z",
+      "body": null,
+      "snippet": "… years on record; and a pandemic that killed millions and exposed the deep inequalities of our world. Finally, an artificial intelligence advancing at breathtaking speed, far ahead of the rules needed to govern it. But the next decades will make …",
+      "link": "https://transcripts.un.org/en/briefing/sg/2026-12-16?t=0:38"
+    },
     {
       "meetingId": "asset/k16/k160n4og3b",
       "term": "artificial intelligence",
@@ -33,6 +44,17 @@
       "body": null,
       "snippet": "… an increasingly AI-driven world, digital literacy and human rights literacy must go hand in hand. Knowing how to use artificial intelligence is no longer sufficient. Young people must also be able to critically assess its outputs, recognize its risks, and …",
       "link": "https://transcripts.un.org/en/asset/k1x/k1xyzitdr3?t=1:13:39"
+    },
+    {
+      "meetingId": "asset/k1g/k1gk3slowc",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "High-level Dialogue 3: Advanced AI and security (IGF 2026)",
+      "date": "2026-12-15T00:00:00.000Z",
+      "body": null,
+      "snippet": "… a global system integrator working with large language models and model providers from across the world, and to deploy artificial intelligence into banks, into institutions, into governments, into grids, and telecom networks. So from this standpoint, I can tell you …",
+      "link": "https://transcripts.un.org/en/asset/k1g/k1gk3slowc?t=11:14"
     },
     {
       "meetingId": "asset/k1k/k1k8rranmp",
@@ -2178,28 +2200,6 @@
       "body": "General Assembly",
       "snippet": "… the rights of children, youth, peasants, and other marginalized and vulnerable groups. We commend the Council's growing attention to artificial intelligence. Bangladesh co-led, with seven other member states, the first ever resolution on AI and human rights in the Council. …",
       "link": "https://transcripts.un.org/en/ga/81/32?t=16:40"
-    },
-    {
-      "meetingId": "ga/c3/81/36",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Third Committee, 36th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-30T00:00:00.000Z",
-      "body": "Third Committee",
-      "snippet": "… and responsive. The Council has also continued to advance discussions on thematic challenges, including the human rights implications of artificial intelligence and digital technologies, demonstrating its ability to address both urgent crises and emerging global issues. We continue to support …",
-      "link": "https://transcripts.un.org/en/ga/c3/81/36?t=54:27"
-    },
-    {
-      "meetingId": "asset/k1p/k1pmsu6yt7",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "4th Meeting, Social Forum 2026",
-      "date": "2026-10-30T00:00:00.000Z",
-      "body": null,
-      "snippet": "… were disrupted. However, there are obstacles that are preventing us from fully unlocking the power of digital technology and artificial intelligence to deliver better health outcomes for all. Today, we have five distinguished panelists with us for this session, all …",
-      "link": "https://transcripts.un.org/en/asset/k1p/k1pmsu6yt7?t=16:09"
     }
   ]
 }

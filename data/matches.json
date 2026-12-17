@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-16T23:42:22.463Z",
+  "generatedAt": "2026-12-17T04:16:10.460Z",
   "matches": [
+    {
+      "meetingId": "sc/10300/2",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "(Resumed) Maintenance of International Peace and Security - Security Council, 10300th meeting",
+      "date": "2026-12-16T00:00:00.000Z",
+      "body": "Security Council",
+      "snippet": "… settling international disputes exclusively by peaceful means. At the same time, rapid advances in information and communication technologies, including artificial intelligence, offer new opportunities for early warning, and conflict prevention, while also presenting challenges that require careful consideration. Madam President, …",
+      "link": "https://transcripts.un.org/en/sc/10300/2?t=3:01:50"
+    },
     {
       "meetingId": "briefing/sg/2026-12-16",
       "term": "artificial intelligence",
@@ -154,6 +165,17 @@
       "body": "General Assembly",
       "snippet": "… should shape partnerships from day one. South-South and triangular cooperation should place seeds at the center. Digital tools and artificial intelligence must be used responsibly to scale what works in strengthening resilience and expanding economic opportunities. SEEDS must have equal …",
       "link": "https://transcripts.un.org/en/asset/k1l/k1lzofto4f?t=10:18"
+    },
+    {
+      "meetingId": "asset/k1q/k1qumosh53",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "High-level Dialogue 2: Knowledge in the age of AI (IGF 2026)",
+      "date": "2026-12-14T00:00:00.000Z",
+      "body": null,
+      "snippet": "… drought, learn from elephants where to find the water. Now, we focus everything on data, while the most of artificial intelligence is about knowledge and hopefully sometimes wisdom. And it is important to keep it in mind, while data matters …",
+      "link": "https://transcripts.un.org/en/asset/k1q/k1qumosh53?t=6:56"
     },
     {
       "meetingId": "asset/k1c/k1cncqln8r",
@@ -2178,28 +2200,6 @@
       "body": null,
       "snippet": "… our governance is More detail-oriented and intelligence-based, and we are also building smart cities and where cities are utilizing artificial intelligence, internet, as well as other intelligent technologies, and also. promoting a more accessible and internet-based government services. And in …",
       "link": "https://transcripts.un.org/en/asset/k10/k10hhu7fnp?t=48:29"
-    },
-    {
-      "meetingId": "ga/c1/81/27",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "First Committee, 27th plenary meeting - General Assembly, 81st session",
-      "date": "2026-10-30T00:00:00.000Z",
-      "body": "First Committee",
-      "snippet": "… the issue of lethal autonomous weapons, Indonesia welcomes the adoption of draft resolution L/37. The growing military application of artificial intelligence and increasing autonomy in weapons systems demand meaningful human judgment and control, accountability over the use of force, and …",
-      "link": "https://transcripts.un.org/en/ga/c1/81/27?t=17:22"
-    },
-    {
-      "meetingId": "ga/81/32",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "General Assembly: 32nd plenary meeting, 81st session",
-      "date": "2026-10-30T00:00:00.000Z",
-      "body": "General Assembly",
-      "snippet": "… the rights of children, youth, peasants, and other marginalized and vulnerable groups. We commend the Council's growing attention to artificial intelligence. Bangladesh co-led, with seven other member states, the first ever resolution on AI and human rights in the Council. …",
-      "link": "https://transcripts.un.org/en/ga/81/32?t=16:40"
     }
   ]
 }

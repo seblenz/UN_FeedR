@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-17T04:16:10.460Z",
+  "generatedAt": "2026-12-17T21:42:14.713Z",
   "matches": [
+    {
+      "meetingId": "ga/81/54",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "General Assembly: 54th plenary meeting, 81st session",
+      "date": "2026-12-17T00:00:00.000Z",
+      "body": "General Assembly",
+      "snippet": "… covered a range of items and topics within the committee for review. This includes information and communication technologies and artificial intelligence, questions related to trade, the international financial system, debt sustainability, combating illicit financial flows, promoting investment, international tax cooperation, …",
+      "link": "https://transcripts.un.org/en/ga/81/54?t=21:30"
+    },
+    {
+      "meetingId": "asset/k1i/k1ifpiwln8",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "High-level Briefing in commemoration of World Basketball Day 2026",
+      "date": "2026-12-17T00:00:00.000Z",
+      "body": null,
+      "snippet": "… in Guinea is at the grassroots level. So I'm curious to know how do you think we'll be incorporating artificial intelligence into sport? My quick question, but I'm just so curious, you know, I think sport is amazing and we've …",
+      "link": "https://transcripts.un.org/en/asset/k1i/k1ifpiwln8?t=2:49:57"
+    },
+    {
+      "meetingId": "sc/10303",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Tribute to the Outgoing Secretary-General - Security Council, 10303rd meeting",
+      "date": "2026-12-17T00:00:00.000Z",
+      "body": "Security Council",
+      "snippet": "… between climate change, peace and security, particularly for the most vulnerable countries. And you began addressing the implications of artificial intelligence for international peace and security. And your discussions helped inform the review of peace operations I presented in August. …",
+      "link": "https://transcripts.un.org/en/sc/10303?t=23:07"
+    },
     {
       "meetingId": "sc/10300/2",
       "term": "artificial intelligence",
@@ -2167,39 +2200,6 @@
       "body": null,
       "snippet": "… are not planning any specific product for that occasion. We believe that the issue of emerging technologies, including the artificial intelligence and their impact on peace and security, is a topic that will stay on the Council's agenda. It has …",
       "link": "https://transcripts.un.org/en/asset/k1t/k1tt59wk6k?t=16:49"
-    },
-    {
-      "meetingId": "ga/c3/81/38",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Third Committee, 38th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-02T00:00:00.000Z",
-      "body": "Third Committee",
-      "snippet": "… strengthen measures to prevent and address racism online and offline, invest in affordable and resilient digital connectivity, and ground artificial intelligence governance in human rights. non-discrimination, and the rights of the child. Anti-racism education, digital literacy, and critical thinking should …",
-      "link": "https://transcripts.un.org/en/ga/c3/81/38?t=17:16"
-    },
-    {
-      "meetingId": "ga/c4/81/16",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Fourth Committee, 16th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-02T00:00:00.000Z",
-      "body": "Fourth Committee",
-      "snippet": "… played a key role in the. Process of reform of the organization. Also, particular attention should be paid to artificial intelligence, which has expanded the scope of information, but also raises complex issues related to trust, responsibility, and the improper …",
-      "link": "https://transcripts.un.org/en/ga/c4/81/16?t=20:54"
-    },
-    {
-      "meetingId": "asset/k10/k10hhu7fnp",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "High-Level Opening Ceremony - World Cities Day 2026 (31 October - 2 November 2026, Fuzhou, China)",
-      "date": "2026-10-31T00:00:00.000Z",
-      "body": null,
-      "snippet": "… our governance is More detail-oriented and intelligence-based, and we are also building smart cities and where cities are utilizing artificial intelligence, internet, as well as other intelligent technologies, and also. promoting a more accessible and internet-based government services. And in …",
-      "link": "https://transcripts.un.org/en/asset/k10/k10hhu7fnp?t=48:29"
     }
   ]
 }

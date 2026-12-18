@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-18T17:15:13.918Z",
+  "generatedAt": "2026-12-18T21:29:42.168Z",
   "matches": [
+    {
+      "meetingId": "asset/k19/k19egetx8h",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "(Part 1) Security Council 1540 Committee annual briefing",
+      "date": "2026-12-18T00:00:00.000Z",
+      "body": "Security Council",
+      "snippet": "… actors, including terrorist groups, from acquiring weapons of mass destruction and the means of delivery. As technologies such as artificial intelligence evolve, they can support non-proliferation efforts while also creating opportunities for misuse. We must remain alert to both developments …",
+      "link": "https://transcripts.un.org/en/asset/k19/k19egetx8h?t=1:16:52"
+    },
+    {
+      "meetingId": "asset/k1l/k1ljew8vv4",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "General Assembly: Briefing by the Secretary-General on the UN80 Initiative - Informal meeting of the plenary, 81st session",
+      "date": "2026-12-18T00:00:00.000Z",
+      "body": "General Assembly",
+      "snippet": "… the full implementation of resolution 80/251, including through our comprehensive mandate review. Second, we should harness digital technologies and artificial intelligence responsibly. They offer opportunities to reduce costs, improve accessibility, and overcome fragmentation. We encourage the Secretariat to accelerate their …",
+      "link": "https://transcripts.un.org/en/asset/k1l/k1ljew8vv4?t=2:47:56"
+    },
     {
       "meetingId": "briefing/geneva/2026-12-18",
       "term": "artificial intelligence",
@@ -2178,28 +2200,6 @@
       "body": "Fourth Committee",
       "snippet": "… in an international context marked by an escalation of a media war against the global south, growth of generative artificial intelligence, crisis of confidence in the information ecosystems and the use of advanced digital technologies in military operations and subversion. …",
       "link": "https://transcripts.un.org/en/ga/c4/81/17?t=8:18"
-    },
-    {
-      "meetingId": "ga/c6/81/35",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Sixth Committee, 35th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-03T00:00:00.000Z",
-      "body": "Sixth Committee",
-      "snippet": "… Commission may wish to address in its commentaries. Lawyers, courts, and governments increasingly rely on research tools driven by artificial intelligence. Such tools are trained on what is most available and most cited. Unless care is taken, they will amplify …",
-      "link": "https://transcripts.un.org/en/ga/c6/81/35?t=1:37:40"
-    },
-    {
-      "meetingId": "ga/c1/81/28",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "First Committee, 28th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-02T00:00:00.000Z",
-      "body": "First Committee",
-      "snippet": "Thank you, Mr. Chairman. Colombia voted in favor of draft resolution L/34 on artificial intelligence in the military domain because we believe that the governance of AI should be based on a multilateral and …",
-      "link": "https://transcripts.un.org/en/ga/c1/81/28?t=6:59"
     }
   ]
 }

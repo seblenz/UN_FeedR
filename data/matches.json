@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-18T03:37:10.907Z",
+  "generatedAt": "2026-12-18T17:15:13.918Z",
   "matches": [
+    {
+      "meetingId": "briefing/geneva/2026-12-18",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "UN Geneva Press Briefing: IOM, WHO, UNICEF, UNODA",
+      "date": "2026-12-18T00:00:00.000Z",
+      "body": null,
+      "snippet": "… technology. As you can imagine, in this area of biology, biotech, particularly these days, the convergence of biology and artificial intelligence, there is a lot of concerns about what could be done there and the risks that we could be …",
+      "link": "https://transcripts.un.org/en/briefing/geneva/2026-12-18?t=1:02:36"
+    },
+    {
+      "meetingId": "asset/k1l/k1lucmypik",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Closing Ceremony (IGF 2026)",
+      "date": "2026-12-18T00:00:00.000Z",
+      "body": null,
+      "snippet": "… Nairobi. Appreciation and congratulations. My name is DP Sharma. I'm an Indian professor and research advisor at AMU of artificial intelligence and digital diplomacy. Came as a IGF DCAD fellow 2026. As AI systems are increasingly transforming the human life …",
+      "link": "https://transcripts.un.org/en/asset/k1l/k1lucmypik?t=5:47"
+    },
     {
       "meetingId": "ecosoc/2026/3",
       "term": "artificial intelligence",
@@ -2178,28 +2200,6 @@
       "body": "First Committee",
       "snippet": "Thank you, Mr. Chairman. Colombia voted in favor of draft resolution L/34 on artificial intelligence in the military domain because we believe that the governance of AI should be based on a multilateral and …",
       "link": "https://transcripts.un.org/en/ga/c1/81/28?t=6:59"
-    },
-    {
-      "meetingId": "ga/c3/81/37",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Third Committee, 37th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-02T00:00:00.000Z",
-      "body": "Third Committee",
-      "snippet": "… could discuss it at more length. Digital space, an issue that was raised. We can link this to the artificial intelligence. We're working on it, but it's a very difficult issue because things change so fast, but we're working on …",
-      "link": "https://transcripts.un.org/en/ga/c3/81/37?t=1:55:40"
-    },
-    {
-      "meetingId": "asset/k1s/k1sz2kfiho",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Afghan Youth at a Crossroads - Rights, Aspirations, Challenges and Opportunities",
-      "date": "2026-11-02T00:00:00.000Z",
-      "body": null,
-      "snippet": "… education. By September 2025, more than 23,000 religious institutions have been registered, repurposed, or established by the Taliban. As artificial intelligence transforms education and employment, young Afghans need scientific knowledge, digital skills, and critical thinking. They must have opportunities to …",
-      "link": "https://transcripts.un.org/en/asset/k1s/k1sz2kfiho?t=19:41"
     }
   ]
 }

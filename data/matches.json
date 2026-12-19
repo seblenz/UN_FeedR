@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-18T21:29:42.168Z",
+  "generatedAt": "2026-12-19T03:31:05.771Z",
   "matches": [
+    {
+      "meetingId": "asset/k10/k10sky31mi",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "High-level Dialogue 5: The road ahead (IGF 2026)",
+      "date": "2026-12-18T00:00:00.000Z",
+      "body": null,
+      "snippet": "… General Assembly, the first real test of whether commitments have become delivery. Second, in 2027, the global dialogue on artificial intelligence governance. which will meet again in New York in May, that is informed by the independent international scientific panel …",
+      "link": "https://transcripts.un.org/en/asset/k10/k10sky31mi?t=1:54"
+    },
+    {
+      "meetingId": "asset/k1p/k1pbwlk4e9",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Open Mic (IGF 2026)",
+      "date": "2026-12-18T00:00:00.000Z",
+      "body": null,
+      "snippet": "… Nairobi. Appreciation and congratulations. My name is DP Sharma. I'm an Indian professor and research advisor at AMU of artificial intelligence and digital diplomacy. Came as a IGF DCAD fellow 2026. As AI systems are increasingly transforming the human life …",
+      "link": "https://transcripts.un.org/en/asset/k1p/k1pbwlk4e9?t=29:01"
+    },
     {
       "meetingId": "asset/k19/k19egetx8h",
       "term": "artificial intelligence",
@@ -44,6 +66,17 @@
       "body": null,
       "snippet": "… Nairobi. Appreciation and congratulations. My name is DP Sharma. I'm an Indian professor and research advisor at AMU of artificial intelligence and digital diplomacy. Came as a IGF DCAD fellow 2026. As AI systems are increasingly transforming the human life …",
       "link": "https://transcripts.un.org/en/asset/k1l/k1lucmypik?t=5:47"
+    },
+    {
+      "meetingId": "asset/k13/k131jtwm9j",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Effective Child Online Protection: Global Lessons (IGF 2026)",
+      "date": "2026-12-17T00:00:00.000Z",
+      "body": null,
+      "snippet": "… you there. So we've been listening in the discussion so far, so I would like to take it from artificial intelligence. From our perspective or from our contest as Africans, we happen to have a group of young people tell …",
+      "link": "https://transcripts.un.org/en/asset/k13/k131jtwm9j?t=45:24"
     },
     {
       "meetingId": "ecosoc/2026/3",
@@ -2167,39 +2200,6 @@
       "body": "Third Committee",
       "snippet": "… entrenched racism in border management. These challenges are exacerbated by the criminalization of migration and the invented use of artificial intelligence, contributing to serious human rights violations against Africans and people of African descent on the move. We support the …",
       "link": "https://transcripts.un.org/en/ga/c3/81/39?t=43:26"
-    },
-    {
-      "meetingId": "ga/c6/81/36",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Sixth Committee, 36th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-04T00:00:00.000Z",
-      "body": "Sixth Committee",
-      "snippet": "… in terms of the idea of the general autonomous idea, in particular in new areas such as cyberspace and artificial intelligence. We prioritize a central and pragmatic approach where efficacy of due diligence is based on international cooperation and capacity …",
-      "link": "https://transcripts.un.org/en/ga/c6/81/36?t=1:36:02"
-    },
-    {
-      "meetingId": "ga/c4/81/18",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Fourth Committee, 18th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-04T00:00:00.000Z",
-      "body": "Fourth Committee",
-      "snippet": "… speech have made the already vulnerable situation even more complicated. We are deeply concerned at the rampant use of artificial intelligence and social media to spread fake news, giving rise to ethnic tensions and political rivalries among societies. I would …",
-      "link": "https://transcripts.un.org/en/ga/c4/81/18?t=26:04"
-    },
-    {
-      "meetingId": "ga/c4/81/17",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Fourth Committee, 17th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-03T00:00:00.000Z",
-      "body": "Fourth Committee",
-      "snippet": "… in an international context marked by an escalation of a media war against the global south, growth of generative artificial intelligence, crisis of confidence in the information ecosystems and the use of advanced digital technologies in military operations and subversion. …",
-      "link": "https://transcripts.un.org/en/ga/c4/81/17?t=8:18"
     }
   ]
 }

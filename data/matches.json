@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-20T03:13:28.523Z",
+  "generatedAt": "2026-12-22T05:49:27.468Z",
   "matches": [
+    {
+      "meetingId": "asset/k11/k11400l4pm",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "3rd Session, 16th Meeting of the Task Force on Water and Climate",
+      "date": "2026-12-18T00:00:00.000Z",
+      "body": null,
+      "snippet": "… exceed an amount of $5 billion U.S. Distinguished colleagues, on the basis of past years, could you share how artificial intelligence might be used to derive information about the status of water bodies and forecast for water floors. It would …",
+      "link": "https://transcripts.un.org/en/asset/k11/k11400l4pm?t=2:08:31"
+    },
     {
       "meetingId": "asset/k10/k10sky31mi",
       "term": "artificial intelligence",
@@ -66,6 +77,17 @@
       "body": null,
       "snippet": "… Nairobi. Appreciation and congratulations. My name is DP Sharma. I'm an Indian professor and research advisor at AMU of artificial intelligence and digital diplomacy. Came as a IGF DCAD fellow 2026. As AI systems are increasingly transforming the human life …",
       "link": "https://transcripts.un.org/en/asset/k1l/k1lucmypik?t=5:47"
+    },
+    {
+      "meetingId": "asset/k1n/k1n96cd4kq",
+      "term": "artificial intelligence",
+      "termSlug": "artificial-intelligence",
+      "termType": "keyword",
+      "title": "Young Activists Summit 2026",
+      "date": "2026-12-17T00:00:00.000Z",
+      "body": null,
+      "snippet": "… this year, selected out of 800 applications from 130 countries. Their commitments are different. Microplastics, mental health, oil pollution, artificial intelligence, care for healthcare and violence against children. But these five people have one thing in common. They don't just …",
+      "link": "https://transcripts.un.org/en/asset/k1n/k1n96cd4kq?t=1:47:10"
     },
     {
       "meetingId": "asset/k1r/k1rwhnpbzt",
@@ -2178,28 +2200,6 @@
       "body": null,
       "snippet": "… take measures to promote equal educational opportunities, regardless of their socio-economic background? Third, algorithms in public services. Algorithms and artificial intelligence are increasingly used in public services, including to assess eligibility for support and to advise job seekers. And there …",
       "link": "https://transcripts.un.org/en/cescr/29?t=2:19:14"
-    },
-    {
-      "meetingId": "briefing/geneva/2026-11-06",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "UN Geneva Press Briefing: UNHCR, IOM, UNICEF, WHO",
-      "date": "2026-11-06T00:00:00.000Z",
-      "body": null,
-      "snippet": "… them. And today, the relationship between science and society is facing new pressures. First, science is moving extraordinary fast. Artificial intelligence, genomics, gene therapies, precision medicine, and other technologies are changing what is possible in health. But society does not …",
-      "link": "https://transcripts.un.org/en/briefing/geneva/2026-11-06?t=34:02"
-    },
-    {
-      "meetingId": "ga/c4/81/19",
-      "term": "artificial intelligence",
-      "termSlug": "artificial-intelligence",
-      "termType": "keyword",
-      "title": "Fourth Committee, 19th plenary meeting - General Assembly, 81st session",
-      "date": "2026-11-05T00:00:00.000Z",
-      "body": "Fourth Committee",
-      "snippet": "… more crucial than ever. Our Invest in Peace campaign engages local communities and shows the value of peacekeeping. But artificial intelligence increasingly powers information harms. In consultation with Member States, we are strengthening uniformed capabilities on information integrity. Excellencies, we …",
-      "link": "https://transcripts.un.org/en/ga/c4/81/19?t=21:32"
     }
   ]
 }
